@@ -101,3 +101,7 @@ adb bugreport bugreport.zip
 
 
 
+
+**Performing Android logical Backup**
+
+
