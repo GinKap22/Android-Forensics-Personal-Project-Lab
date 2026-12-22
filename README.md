@@ -1,2 +1,13 @@
 # Android-Forensics-Personal-Project-Lab
 Personal Android forensics research: exploring file systems, app caches, and evidence recovery.
+
+Android Forensics & Artifact Extraction Toolkit
+
+An independent digital forensics research project focused on acquiring, parsing, and analyzing mobile artifacts from Android OS environments.
+
+Key Objectives & Methodology
+
+• Data Acquisition: Performed logical and file-system extractions via Android Debug Bridge (ADB) and custom recovery environments.
+• Artifact Parsing: Automated the extraction of actionable intelligence from SQLite databases (SMS/MMS, call logs, browser history, third-party messaging apps) and system configuration files.
+• Timeline Reconstruction: Correlated timestamps across WAL files, system logs (logcat), and application caches to map user behavior and detect data tampering.
+• Tools Utilized: ADB, ALEAPP (Android Logs Events And Protobuf Parser), Autopsy, DB Browser for SQLite, Python.
