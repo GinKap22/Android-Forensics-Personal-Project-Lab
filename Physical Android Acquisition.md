@@ -18,4 +18,8 @@ Used for communication with the Android device.
 
 _Using ADB / Android Platform Tools_
 
-<img width="238" height="59" alt="image" src="https://github.com/user-attachments/assets/00498680-9afc-49c8-8ff4-9ab86b1b416f" />
+
+<img width="635" height="388" alt="image" src="https://github.com/user-attachments/assets/133e6111-d698-4819-ba13-9fbfbce96de6" />
+
+
+
