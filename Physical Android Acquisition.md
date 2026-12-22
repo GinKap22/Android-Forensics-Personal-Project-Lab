@@ -1,6 +1,6 @@
-1. Preparation of my personal old Android device
+Preparation of my personal old Android device
 
-**OPPO CPH1909**
+  **OPPO CPH1909**
 
 1. Open Settings.
 2. Go to About Phone.
