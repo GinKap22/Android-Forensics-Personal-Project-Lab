@@ -1,4 +1,4 @@
-Preparation of my personal old Android device
+**Preparation of my personal old Android device**
 
   **OPPO CPH1909**
 
@@ -10,3 +10,12 @@ Preparation of my personal old Android device
 6. Enable USB Debugging.
 7. Connect your phone to your Windows computer.
 8. Unlock the phone and accept the USB debugging authorization prompt.
+
+
+**Documentation before acquisition**
+
+Used for communication with the Android device.
+
+_Using ADB / Android Platform Tools _
+
+<img width="238" height="59" alt="image" src="https://github.com/user-attachments/assets/00498680-9afc-49c8-8ff4-9ab86b1b416f" />
