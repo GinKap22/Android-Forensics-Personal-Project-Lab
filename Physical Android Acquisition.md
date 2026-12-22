@@ -4,7 +4,7 @@ Preparation of my personal old Android device
 
 1. Open Settings.
 2. Go to About Phone.
-3. Tap _version_ seven times.
+3. Tap _version_ (CPH1909EX_11_A.46) seven times.
 4. Return to Settings.
 5. Open Additional Settings → Developer Options.
 6. Enable USB Debugging.
