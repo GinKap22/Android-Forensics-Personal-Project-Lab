@@ -7,10 +7,10 @@ An independent digital forensics research project focused on acquiring, parsing,
 
 _Key Objectives & Methodology_
 
-• Data Acquisition: Performed logical and file-system extractions via Android Debug Bridge (ADB) and custom recovery environments.
+• _**Data Acquisition**_: Performed logical and file-system extractions via Android Debug Bridge (ADB) and custom recovery environments.
 
-• Artifact Parsing: Automated the extraction of actionable intelligence from SQLite databases (SMS/MMS, call logs, browser history, third-party messaging apps) and system configuration files.
+• _**Artifact Parsing**_: Automated the extraction of actionable intelligence from SQLite databases (SMS/MMS, call logs, browser history, third-party messaging apps) and system configuration files.
 
-• Timeline Reconstruction: Correlated timestamps across WAL files, system logs (logcat), and application caches to map user behavior and detect data tampering.
+• _**Timeline Reconstruction**_: Correlated timestamps across WAL files, system logs (logcat), and application caches to map user behavior and detect data tampering.
 
-• Tools Utilized: ADB, ALEAPP (Android Logs Events And Protobuf Parser), Autopsy, DB Browser for SQLite.
+• _**Tools Utilized**_: ADB, ALEAPP (Android Logs Events And Protobuf Parser), Autopsy, DB Browser for SQLite.
