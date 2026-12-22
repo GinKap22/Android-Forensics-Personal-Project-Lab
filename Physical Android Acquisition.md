@@ -60,12 +60,7 @@ adb shell date
 
 <img width="635" height="430" alt="image" src="https://github.com/user-attachments/assets/91900b30-24c9-4e0d-920f-e1afb5728568" />
 
-
-
-
-
 **Collecting Information through ADB**
-
 
 A. Installed applications
 adb shell pm list packages > installed_packages.txt
