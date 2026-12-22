@@ -16,6 +16,6 @@
 
 Used for communication with the Android device.
 
-_Using ADB / Android Platform Tools _
+_Using ADB / Android Platform Tools_
 
 <img width="238" height="59" alt="image" src="https://github.com/user-attachments/assets/00498680-9afc-49c8-8ff4-9ab86b1b416f" />
