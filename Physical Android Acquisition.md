@@ -23,3 +23,7 @@ _Using ADB / Android Platform Tools_
 
 
 
+<img width="935" height="278" alt="image" src="https://github.com/user-attachments/assets/3e0fa8bb-7fea-4f71-8eb1-3205e42c53c7" />
+
+
+
