@@ -1,11 +1,11 @@
 # Android-Forensics-Personal-Project-Lab
-Personal Android forensics research: exploring file systems, app caches, and evidence recovery.
+_Personal Android forensics research: exploring file systems, app caches, and evidence recovery._
 
-Android Forensics & Artifact Extraction Toolkit
+**Android Forensics & Artifact Extraction Toolkit**
 
 An independent digital forensics research project focused on acquiring, parsing, and analyzing mobile artifacts from Android OS environments.
 
-Key Objectives & Methodology
+_Key Objectives & Methodology_
 
 • Data Acquisition: Performed logical and file-system extractions via Android Debug Bridge (ADB) and custom recovery environments.
 
