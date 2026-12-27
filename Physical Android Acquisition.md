@@ -102,6 +102,12 @@ adb bugreport bugreport.zip
 
 
 
+
+
 **Performing Android logical Backup**
+
+
+<img width="807" height="399" alt="image" src="https://github.com/user-attachments/assets/5467144b-b36d-4c9b-a52f-55626ae94273" />
+
 
 
